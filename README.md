@@ -1,5 +1,5 @@
 # WEEK-3
-The final output with notifications and alerts , thank you 
+The final output with notifications and alerts and it is going to be alert those people who will be sufferd already about this drought conditions , thank you .
 def main():
     print("="*60)
     print(f"[{datetime.now():%Y-%m-%d %H:%M}] Risk for {CITY}, {COUNTRY}")
